@@ -182,3 +182,33 @@ body {
   background: var(--color-primary-container);
   color: var(--color-on-primary-container);
 }
+
+@media print {
+  html:has(.laudo-tecnico) {
+    page: laudo;
+  }
+
+  body:has(.laudo-tecnico) {
+    display: block;
+    min-height: 0;
+  }
+
+  body:has(.laudo-tecnico) > :not(main) {
+    display: none;
+  }
+
+  main:has(.laudo-tecnico) {
+    max-width: none;
+    padding: 0;
+  }
+}
+
+@page laudo {
+  margin: 12mm;
+  @top-left { content: ""; }
+  @top-center { content: ""; }
+  @top-right { content: ""; }
+  @bottom-left { content: ""; }
+  @bottom-center { content: ""; }
+  @bottom-right { content: ""; }
+}

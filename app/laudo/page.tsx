@@ -137,7 +137,7 @@ export default function LaudoTecnicoBancada() {
   const naCount = items.filter((i) => i.status === "na").length;
 
   return (
-    <div className="print:text-black print:bg-white">
+    <div className="laudo-tecnico print:text-black print:bg-white">
       {/* Cabeçalho de Ações (Oculto na impressão) */}
       <div className="mb-8 flex flex-wrap items-start justify-between gap-4 print:hidden">
         <div>
@@ -173,7 +173,7 @@ export default function LaudoTecnicoBancada() {
       <div className="hidden print:flex items-center justify-between border-b-2 border-slate-900 pb-4 mb-6">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-black">
-            FLIPWARE — LAUDO DE DIAGNÓSTICO DE HARDWARE
+            LAUDO DE DIAGNÓSTICO DE HARDWARE
           </h1>
           <p className="text-xs text-slate-600 font-mono">
             Relatório Técnico de Triagem e Testes de Bancada
